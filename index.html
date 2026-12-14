@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>عروس القناة | الإسماعيلية</title>
+<meta name="description" content="موقع عن محافظة الإسماعيلية: حكايتها مع قناة السويس، معالمها، مانجوتها، سمكها، ودراويشها.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b3d91">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://orset-elkanal.vercel.app/">
+<meta property="og:title" content="عروس القناة | محافظة الإسماعيلية">
+<meta property="og:description" content="حكاية الإسماعيلية مع قناة السويس: معالمها، تاريخها، مانجوتها، سمكها، ودراويشها.">
+<meta property="og:image" content="https://orset-elkanal.vercel.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="شعار عروس القناة — محافظة الإسماعيلية">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="عروس القناة | محافظة الإسماعيلية">
+<meta name="twitter:description" content="حكاية الإسماعيلية مع قناة السويس: معالمها، تاريخها، مانجوتها، سمكها، ودراويشها.">
+<meta name="twitter:image" content="https://orset-elkanal.vercel.app/og-image.jpg">
+<link rel="preload" as="image" imagesrcset="photos/webp/hero-800.webp 800w, photos/webp/hero-1600.webp 1600w" imagesizes="100vw" type="image/webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/amiri-700.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/cairo-var.woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="progress-bar" aria-hidden="true"></div>
+<nav id="side-dots" aria-label="التنقل بين الأقسام"></nav>
+
+<header id="site-nav">
+  <div class="nav-inner">
+    <nav class="nav-links" aria-label="أقسام الموقع">
+      <a href="#story">الحكاية</a>
+      <a href="#landmarks">المعالم</a>
+      <a href="#mango">المانجو</a>
+    </nav>
+    <a class="nav-brand" href="#hero">
+      <img src="photos/crest-small.png" width="465" height="456" alt="شعار النادي الإسماعيلي">
+      <span>عروس القناة</span>
+    </a>
+    <nav class="nav-links nav-links-left" aria-label="أقسام إضافية">
+      <a href="#darawish">الدراويش</a>
+      <a href="#telkebir">التل الكبير</a>
+      <a href="#map">الخريطة</a>
+      <a href="#quiz">الكويز</a>
+    </nav>
+    <button id="nav-burger" aria-label="فتح القايمة" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <nav id="nav-mobile" hidden aria-label="قايمة الموبايل">
+    <a href="#story">الحكاية</a>
+    <a href="#landmarks">المعالم</a>
+    <a href="#mango">المانجو</a>
+    <a href="#fish">السمك</a>
+    <a href="#darawish">الدراويش</a>
+    <a href="#telkebir">التل الكبير</a>
+    <a href="#map">الخريطة</a>
+    <a href="#quiz">الكويز</a>
+  </nav>
+</header>
+
+<span id="sound-hint" hidden>دوس عشان تسمع السمسمية</span>
+<button id="sound-toggle" aria-label="تشغيل أو كتم أغنية السمسمية" title="سمسمية الإسماعيلية">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+    <path class="wave w1" d="M15.5 8.5a5 5 0 0 1 0 7"></path>
+    <path class="wave w2" d="M18.5 5.5a9 9 0 0 1 0 13"></path>
+  </svg>
+</button>
+
+<!-- ============ الهيرو ============ -->
+<header id="hero" class="section" data-title="البداية">
+  <div class="hero-bg" aria-hidden="true"><picture><source type="image/webp" srcset="photos/webp/hero-800.webp 800w, photos/webp/hero-1600.webp 1600w" sizes="100vw"><img class="hero-bg-img" src="photos/hero.jpg" width="1920" height="1440" fetchpriority="high" decoding="async" alt=""></picture></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="hero-content">
+    <p class="hero-kicker reveal">محافظة الإسماعيلية</p>
+    <h1 class="hero-title reveal">عروس <span>القناة</span></h1>
+    <p class="hero-sub reveal">مدينة وُلدت من رحم قناة السويس، وتزيّنت بالخضرة والمانجو</p>
+    <a class="hero-cta reveal" href="#story">اتمشّى في المدينة</a>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"><span></span></div>
+</header>
+
+<main>
+
+<!-- ============ حكاية المدينة ============ -->
+<section id="story" class="section" data-title="الحكاية">
+  <h2 class="sec-title">حكاية مدينة وُلدت من القناة</h2>
+  <p class="sec-lead">الإسماعيلية مش مدينة عادية، دي أول مدينة اتبنت عشان مشروع واحد: حفر قناة السويس. عشان كده كل حتة فيها ليها حكاية مع المية.</p>
+
+  <div class="history-figures">
+    <figure class="hf-item">
+      <picture><source type="image/webp" srcset="photos/webp/khedive-800.webp 800w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/khedive.jpg" width="1336" height="1920" decoding="async" alt="بورتريه رسمي للخديوي إسماعيل" loading="lazy"></picture>
+      <figcaption>الخديوي إسماعيل، اللي اتسمت المدينة على اسمه</figcaption>
+    </figure>
+    <figure class="hf-item">
+      <picture><source type="image/webp" srcset="photos/webp/aguila-663.webp 663w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/aguila.jpg" width="663" height="477" decoding="async" alt="طبعة أسبانية من 1869 لوصول موكب افتتاح القناة للإسماعيلية" loading="lazy"></picture>
+      <figcaption>وصول موكب الافتتاح للإسماعيلية، طبعة من سنة 1869</figcaption>
+    </figure>
+    <figure class="hf-item">
+      <picture><source type="image/webp" srcset="photos/webp/history-800.webp 800w, photos/webp/history-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/history.jpg" width="1920" height="1448" decoding="async" alt="صورة تاريخية لقناة السويس عند الإسماعيلية في القرن التاسع عشر" loading="lazy"></picture>
+      <figcaption>قناة السويس عند الإسماعيلية، صورة تاريخية</figcaption>
+    </figure>
+    <figure class="hf-item">
+      <picture><source type="image/webp" srcset="photos/webp/gare-800.webp 800w, photos/webp/gare-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/gare.jpg" width="1600" height="1060" decoding="async" alt="كارت بريدي قديم لمحطة قطار الإسماعيلية" loading="lazy"></picture>
+      <figcaption>محطة قطار الإسماعيلية، كارت بريدي قديم</figcaption>
+    </figure>
+    <figure class="hf-item">
+      <picture><source type="image/webp" srcset="photos/webp/office-800.webp 800w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/office.jpg" width="906" height="574" decoding="async" alt="كارت بريدي قديم لمكتب شركة قناة السويس بالإسماعيلية" loading="lazy"></picture>
+      <figcaption>مكتب شركة قناة السويس بالإسماعيلية، كارت بريدي قديم</figcaption>
+    </figure>
+    <figure class="hf-item">
+      <picture><source type="image/webp" srcset="photos/webp/flamboyants-800.webp 800w, photos/webp/flamboyants-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/flamboyants.jpg" width="1920" height="1424" decoding="async" alt="أشجار البونسيانة في الإسماعيلية، صورة ملونة قديمة" loading="lazy"></picture>
+      <figcaption>أشجار البونسيانة في جناين المدينة، صورة قديمة ملونة</figcaption>
+    </figure>
+  </div>
+
+  <div class="timeline">
+    <div class="tl-item"><span class="tl-year">1862</span><div class="tl-card"><h3>حجر الأساس</h3><p>في 27 أبريل 1862 اتحط حجر الأساس لمدينة التمساح، مقر شركة حفر قناة السويس.</p></div></div>
+    <div class="tl-item"><span class="tl-year">1863</span><div class="tl-card"><h3>الاسم</h3><p>في 4 مارس 1863 اتسمت المدينة "الإسماعيلية" على اسم الخديوي إسماعيل.</p></div></div>
+    <div class="tl-item"><span class="tl-year">1869</span><div class="tl-card"><h3>الافتتاح الأسطوري</h3><p>في 17 نوفمبر 1869 اتفتحت قناة السويس للملاحة العالمية في حضور ملوك ورؤساء العالم.</p></div></div>
+    <div class="tl-item"><span class="tl-year">1924</span><div class="tl-card"><h3>ميلاد الدراويش</h3><p>الأهالي أسسوا النادي الإسماعيلي بالجهود الذاتية، وابتدت حكاية القلعة الصفرا.</p></div></div>
+    <div class="tl-item"><span class="tl-year">1952</span><div class="tl-card"><h3>معركة 25 يناير</h3><p>شرطة وأهالي الإسماعيلية وقفوا في وش القوات البريطانية، ويوم 25 يناير بقى عيد الشرطة المصرية.</p></div></div>
+    <div class="tl-item"><span class="tl-year">1973</span><div class="tl-card"><h3>ملحمة أبو عطوة</h3><p>في حرب أكتوبر، الجيش وأهل المدينة تصدوا لمحاولة اقتحامها وكسروا الهجوم عند أبو عطوة.</p></div></div>
+    <div class="tl-item"><span class="tl-year">2015</span><div class="tl-card"><h3>قناة السويس الجديدة</h3><p>في أغسطس 2015 اتفتحت القناة الجديدة جنب المجرى القديم، عشان حركة السفن تبقى أسرع في الاتجاهين.</p></div></div>
+  </div>
+</section>
+
+<div class="photo-quote" style="background-image:image-set(url('photos/webp/canal-1600.webp') type('image/webp'), url('photos/canal.jpg') type('image/jpeg'))">
+  <p>"ابتسم.. أنت في الإسماعيلية"</p>
+</div>
+
+<!-- ============ المعالم ============ -->
+<section id="landmarks" class="section" data-title="المعالم">
+  <h2 class="sec-title">معالم لازم تعرفها</h2>
+  <p class="sec-lead">كل كارت وراه حكاية. دوس على أي واحد.</p>
+
+  <div class="cards-grid">
+    <button class="lm-card" data-modal="m-timsah">
+      <picture><source type="image/webp" srcset="photos/webp/timsah-800.webp 800w, photos/webp/timsah-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/timsah.jpg" width="1920" height="1440" decoding="async" alt="مراكب على بحيرة التمساح وخلفها عمارات مدينة الإسماعيلية" loading="lazy"></picture>
+      <div class="lm-label"><h3>بحيرة التمساح</h3><p>قلب المدينة المائي وشواطئها</p></div>
+    </button>
+
+    <button class="lm-card" data-modal="m-museum">
+      <picture><source type="image/webp" srcset="photos/webp/museum-800.webp 800w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/museum.jpg" width="800" height="533" decoding="async" alt="مبنى متحف آثار الإسماعيلية الأصفر من الخارج" loading="lazy"></picture>
+      <div class="lm-label"><h3>متحف آثار الإسماعيلية</h3><p>أقدم متحف إقليمي في مصر</p></div>
+    </button>
+
+    <button class="lm-card" data-modal="m-lesseps">
+      <picture><source type="image/webp" srcset="photos/webp/lesseps-800.webp 800w, photos/webp/lesseps-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/lesseps.jpg" width="1920" height="1440" decoding="async" alt="فيلا ديليسبس الخشبية وسط النخيل" loading="lazy"></picture>
+      <div class="lm-label"><h3>بيت ديليسبس</h3><p>فيلا المهندس صاحب مشروع القناة</p></div>
+    </button>
+
+    <button class="lm-card" data-modal="m-malaha">
+      <picture><source type="image/webp" srcset="photos/webp/malaha-800.webp 800w, photos/webp/malaha-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/malaha.jpg" width="1920" height="1280" decoding="async" alt="أشجار حديقة الملاحة بالإسماعيلية" loading="lazy"></picture>
+      <div class="lm-label"><h3>جناين الملاحة ونمرة 6</h3><p>أحلى مشوار على القناة</p></div>
+    </button>
+
+    <button class="lm-card" data-modal="m-irshad">
+      <picture><source type="image/webp" srcset="photos/webp/irshad-800.webp 800w, photos/webp/irshad-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/irshad.jpg" width="1920" height="1272" decoding="async" alt="مبنى الإرشاد مقر هيئة قناة السويس على بحيرة التمساح وقت الغروب" loading="lazy"></picture>
+      <div class="lm-label"><h3>مبنى الإرشاد</h3><p>مقر هيئة قناة السويس على البحيرة</p></div>
+    </button>
+
+    <button class="lm-card" data-modal="m-qantara">
+      <picture><source type="image/webp" srcset="photos/webp/bridge-800.webp 800w, photos/webp/bridge-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/bridge.jpg" width="1920" height="1275" decoding="async" alt="كوبري السلام المعلق فوق قناة السويس عند القنطرة" loading="lazy"></picture>
+      <div class="lm-label"><h3>القنطرة وفايد والتل الكبير</h3><p>مدن المحافظة وكباريها</p></div>
+    </button>
+
+    <button class="lm-card" data-modal="m-tabia">
+      <picture><source type="image/webp" srcset="photos/webp/tabia-800.webp 800w, photos/webp/tabia-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/tabia.jpg" width="1920" height="1207" decoding="async" alt="صورة تاريخية لخنادق التل الكبير" loading="lazy"></picture>
+      <div class="lm-label"><h3>طابية عرابي</h3><p>خنادق التل الكبير 1882</p></div>
+    </button>
+
+    <button class="lm-card" data-modal="m-cemetery">
+      <picture><source type="image/webp" srcset="photos/webp/cemetery-800.webp 800w, photos/webp/cemetery-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/cemetery.jpg" width="1920" height="1440" decoding="async" alt="مدخل مقبرة فايد الحربية لجنود الكومنولث" loading="lazy"></picture>
+      <div class="lm-label"><h3>مقابر الكومنولث بفايد</h3><p>ذاكرة الحرب العالمية التانية</p></div>
+    </button>
+
+    <button class="lm-card" data-modal="m-october">
+      <picture><source type="image/webp" srcset="photos/webp/abuatwa-800.webp 800w, photos/webp/abuatwa-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/abuatwa.jpg" width="1783" height="1173" decoding="async" alt="قوات مصرية أمام دبابات إسرائيلية مدمّرة قرب قرية أبو عطوة سنة 1973" loading="lazy"></picture>
+      <div class="lm-label"><h3>أبو عطوة وتبة الشجرة</h3><p>ذاكرة أكتوبر 1973</p></div>
+    </button>
+  </div>
+</section>
+
+<!-- ============ المانجو ============ -->
+<section id="mango" class="section mango" data-title="المانجو">
+  <h2 class="sec-title">مملكة المانجو</h2>
+  <p class="sec-lead">اسمع إسماعيلية، اسمع مانجو. المحافظة مشهورة بأجود أنواع المانجو في مصر، وكل صيف مهرجان المانجو بيلم الناس على البساتين، وفي الربيع مهرجان الفراولة.</p>
+
+  <div class="mango-stage">
+    <figure class="mango-photo">
+      <picture><source type="image/webp" srcset="photos/webp/mango-800.webp 800w, photos/webp/mango-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/mango.jpg" width="1920" height="1440" decoding="async" alt="مانجو مصرية" loading="lazy"></picture>
+    </figure>
+    <div class="mango-types">
+      <h3>أصناف باسمها</h3>
+      <div class="chips">
+        <span class="chip">العويس</span>
+        <span class="chip">الناعومي</span>
+        <span class="chip">الصديقة</span>
+        <span class="chip">السكري</span>
+      </div>
+      <p>من أشهر الأصناف اللي بتتزرع في بساتين الإسماعيلية، وفيه أصناف بتتصدّر لبره مصر.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ السمك ============ -->
+<section id="fish" class="section fish" data-title="السمك">
+  <div class="fish-banner" role="img" aria-label="سوق السمك في الإسماعيلية"></div>
+  <div class="fish-inner">
+    <h2 class="sec-title light">من البحيرة للسفرة</h2>
+    <p class="sec-lead light">بحيرة التمساح والبحيرات المرة وفايد وأبو سلطان مناطق صيد غنية، وأكل السمك في الإسماعيلية حكاية تانية.</p>
+    <div class="chips big">
+      <span class="chip">بلطي</span>
+      <span class="chip">جمبري</span>
+      <span class="chip">دنيس</span>
+      <span class="chip">قاروص</span>
+      <span class="chip">سيجان</span>
+      <span class="chip">طوبار</span>
+    </div>
+    <p class="note light">دي من أشهر أسماك المحافظة، وتلاقيها طازة في سوق السمك ومطاعم البلاجات.</p>
+  </div>
+</section>
+
+<!-- ============ الدراويش ============ -->
+<section id="darawish" class="section darawish" data-title="الدراويش">
+  <div class="darawish-grid">
+    <div class="darawish-photos">
+    <figure class="darawish-photo">
+      <picture><source type="image/webp" srcset="photos/webp/stadium-800.webp 800w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/stadium.jpg" width="960" height="576" decoding="async" alt="استاد الإسماعيلية من الداخل" loading="lazy"></picture>
+      <figcaption>استاد الإسماعيلية</figcaption>
+    </figure>
+    <figure class="darawish-photo">
+      <picture><source type="image/webp" srcset="photos/webp/team69-730.webp 730w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/team69.jpg" width="730" height="486" decoding="async" alt="فريق النادي الإسماعيلي بطل أفريقيا سنة 1969" loading="lazy"></picture>
+      <figcaption>فريق 1969.. أول بطل أفريقي مصري وعربي</figcaption>
+    </figure>
+    </div>
+    <div>
+      <img class="darawish-crest" src="photos/crest-small.png" width="465" height="456" alt="شعار النادي الإسماعيلي" loading="lazy" decoding="async">
+      <h2 class="sec-title light">روح المدينة.. الدراويش</h2>
+      <p class="darawish-text">وفي قلب المدينة قلعة صفرا: النادي الإسماعيلي. الأهالي أسسوه بجهودهم الذاتية سنة 1924 باسم "نادي النهضة"، وبعدها اتسمى على اسم المدينة. سنة 1969 بقى أول فريق مصري وعربي ياخد بطولة أفريقيا للأندية.</p>
+      <p class="darawish-text small">الأصفر والأزرق هنا مش مجرد ألوان، دي هوية مدينة: أصفر الرمال والمانجو، وأزرق مية القناة.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ التل الكبير ============ -->
+<section id="telkebir" class="section telkebir" data-title="التل الكبير">
+  <h2 class="sec-title">التل الكبير.. أرض المعركة</h2>
+  <p class="sec-lead">أقصى غرب المحافظة على طريق القاهرة، وأرضها شاهدة على معركة غيّرت تاريخ مصر.</p>
+
+  <div class="tk-feature">
+    <figure class="tk-photo">
+      <picture><source type="image/webp" srcset="photos/webp/telkbir-battle-800.webp 800w, photos/webp/telkbir-battle-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/telkbir-battle.jpg" width="1920" height="1293" decoding="async" alt="لوحة فنية لمعركة التل الكبير 13 سبتمبر 1882" loading="lazy"></picture>
+    </figure>
+    <div class="tk-text">
+      <h3>معركة 13 سبتمبر 1882</h3>
+      <p>في ليلة 13 سبتمبر 1882، هاجمت القوات البريطانية بقيادة الجنرال ولسلي جيش أحمد عرابي المتمركز في التل الكبير هجومًا ليليًا مباغتًا. انتهت المعركة سريعًا، وكانت نقطة التحول اللي فتحت الطريق للاحتلال البريطاني لمصر.</p>
+      <p>الخنادق والتحصينات اللي حفرها جيش عرابي لسه أثرها باقي، وأشهرها طابية عرابي.</p>
+    </div>
+  </div>
+
+  <div class="tk-grid">
+    <figure class="tk-card">
+      <picture><source type="image/webp" srcset="photos/webp/telkbir-redoubts-800.webp 800w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/telkbir-redoubts.jpg" width="1468" height="853" decoding="async" alt="صورة من سنة 1882 لتحصينات التل الكبير على ضفة الترعة" loading="lazy"></picture>
+      <figcaption class="tk-body">
+        <h3>التحصينات على الترعة، 1882</h3>
+        <p>صورة حقيقية من سنة 1882 للريدوتات (التحصينات الترابية) على ضفة ترعة المياه الحلوة — نفس خطوط الدفاع اللي اتقاتل عليها العرابيون.</p>
+      </figcaption>
+    </figure>
+
+    <figure class="tk-card">
+      <picture><source type="image/webp" srcset="photos/webp/telkbir-graveyard-800.webp 800w, photos/webp/telkbir-graveyard-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/telkbir-graveyard.jpg" width="1920" height="1252" decoding="async" alt="لوح تذكاري قديم في مقبرة التل الكبير" loading="lazy"></picture>
+      <figcaption class="tk-body">
+        <h3>مقبرة التل الكبير</h3>
+        <p>لوح تذكاري في مقبرة المدينة لجنود فوج لايف جاردز اللي ماتوا في حملة 1882، ومنقوش عليه أسماء قتلى المحسمة والقصاصين.</p>
+      </figcaption>
+    </figure>
+
+    <figure class="tk-card">
+      <picture><source type="image/webp" srcset="photos/webp/telkbir-memorial-800.webp 800w, photos/webp/telkbir-memorial-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/telkbir-memorial.jpg" width="1920" height="1251" decoding="async" alt="النصب التذكاري لكتيبة كاميرون هايلاندرز بالتل الكبير" loading="lazy"></picture>
+      <figcaption class="tk-body">
+        <h3>نصب كاميرون هايلاندرز</h3>
+        <p>النصب التذكاري للكتيبة الاسكتلندية لقتلى معركة 13 سبتمبر 1882 — ومن الأسماء المنقوشة عليه جندي مات في الإسماعيلية.</p>
+      </figcaption>
+    </figure>
+
+    <figure class="tk-card">
+      <picture><source type="image/webp" srcset="photos/webp/telkbir-lancers-800.webp 800w, photos/webp/telkbir-lancers-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/telkbir-lancers.jpg" width="1920" height="607" decoding="async" alt="ضباط الفرقة 18 لانسرز الهندية في التل الكبير سنة 1918" loading="lazy"></picture>
+      <figcaption class="tk-body">
+        <h3>الفرقة 18 لانسرز، 1918</h3>
+        <p>ضباط الفرقة الهندية في التل الكبير أثناء الحرب العالمية الأولى. المنطقة فضلت معسكر مهم، وتشرشل نفسه زار معسكرها سنة 1942.</p>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ المحافظة ============ -->
+<section id="map" class="section" data-title="المحافظة">
+  <h2 class="sec-title">المحافظة كلها</h2>
+  <p class="sec-lead">الإسماعيلية مش بس المدينة، دي سبع مراكز على ضفتين القناة. دوس على أي نقطة.</p>
+
+  <div class="map-wrap">
+    <div id="gov-map" role="region" aria-label="خريطة تفاعلية لمراكز محافظة الإسماعيلية"></div>
+    <div id="map-fallback" class="map-fallback" hidden></div>
+    <div class="map-side">
+      <figure class="map-photo">
+        <picture><source type="image/webp" srcset="photos/webp/bitterlake-800.webp 800w" sizes="(max-width: 768px) 100vw, 640px"><img src="photos/bitterlake.jpg" width="1440" height="960" decoding="async" alt="صورة من الفضاء للبحيرات المرة وتمر بها سفن قناة السويس" loading="lazy"></picture>
+        <figcaption>البحيرات المرة من الفضاء، والسفن عدّاية</figcaption>
+      </figure>
+      <div id="map-info" class="map-info"><strong>دوس على نقطة</strong><br>هتظهرلك حكايتها هنا.</div>
+    </div>
+  </div>
+  <p class="note">اسحب الخريطة ودوّس على أي نقطة صفرا. لو النت ضعيف هتظهرلك قايمة المراكز بدل الخريطة.</p>
+</section>
+
+<!-- ============ الكويز ============ -->
+<section id="quiz" class="section quiz" data-title="الكويز">
+  <h2 class="sec-title">قد إيه إنت إسماعيلاوي؟</h2>
+  <p class="sec-lead">خمس أسئلة خفيفة، جاوب وشوف نتيجتك.</p>
+
+  <div id="quiz-box" class="quiz-box">
+    <div id="quiz-q" class="quiz-q"></div>
+    <div id="quiz-opts" class="quiz-opts"></div>
+    <div id="quiz-feedback" class="quiz-feedback"></div>
+    <div id="quiz-progress" class="quiz-progress"></div>
+  </div>
+  <div id="quiz-result" class="quiz-result" hidden>
+    <p id="quiz-score"></p>
+    <p id="quiz-msg"></p>
+    <button id="quiz-restart" class="hero-cta">العب تاني</button>
+  </div>
+</section>
+
+<!-- ============ الحقوق ============ -->
+
+<footer class="footer">
+  <img class="footer-crest" src="photos/crest-small.png" width="465" height="456" alt="شعار النادي الإسماعيلي" loading="lazy" decoding="async">
+  <p class="footer-title">عروس القناة</p>
+  <p>اتعمل بحب لأهل الإسماعيلية. كل المعلومات هنا من مصادر موثقة.</p>
+  <p class="footer-mini">أصفر وأزرق.. على حب المدينة.</p>
+  <button type="button" id="credits-open" class="credits-open">حقوق الصور</button>
+</footer>
+
+</main>
+
+<!-- ============ المودالات ============ -->
+<template id="credits-content">
+  <h3>حقوق الصور</h3>
+  <p>كل الصور هنا من ويكيميديا كومنز برخص مفتوحة، ودي قائمتها بأصحابها:</p>
+  <ul class="credits-list">
+    <li><a href="https://commons.wikimedia.org/wiki/File:ISMAILIA,_NEMRA_6_suez_canal_small_part.jpg" target="_blank" rel="noopener">القناة عند نمرة 6</a> — Mariam elsadek — CC BY-SA 4.0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Ismailia,_Egypt.jpg" target="_blank" rel="noopener">مراكب بحيرة التمساح</a> — The Egy King — CC BY-SA 4.0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:IsmailiaMuseumOutside.jpg" target="_blank" rel="noopener">متحف آثار الإسماعيلية</a> — Roland Unger — CC BY-SA 3.0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Fernidan_de_Lesseps_house_Ismailia.JPG" target="_blank" rel="noopener">بيت ديليسبس</a> — Pierre cb — ملكية عامة</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:IsmailiaHadiqaMallaha.jpg" target="_blank" rel="noopener">حديقة الملاحة</a> — Roland Unger — CC BY-SA 3.0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Suez_Canal_Bridge_(2008)_01.jpg" target="_blank" rel="noopener">كوبري قناة السويس بالقنطرة</a> — Godot13 — CC BY-SA 4.0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Fish_Market_@Ismailia.jpg" target="_blank" rel="noopener">سوق السمك بالإسماعيلية</a> — Nicolás Adamo — CC BY-SA 4.0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Mango_(Egypt),_green_tangerine_(Turkey).jpg" target="_blank" rel="noopener">مانجو مصرية</a> — Retired electrician — CC0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Ismailia_Stadium.jpg" target="_blank" rel="noopener">استاد الإسماعيلية</a> — Jefferestiw — CC BY-SA 4.0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Suez_Canal_Ismailia.jpg" target="_blank" rel="noopener">قناة السويس تاريخيًا</a> — Francis Frith — ملكية عامة</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Great_Bitter_Lake,_Egypt.jpg" target="_blank" rel="noopener">البحيرات المرة من الفضاء</a> — ناسا — ملكية عامة</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:EG-suez-13-bg-ismailia.jpg" target="_blank" rel="noopener">ضفاف القناة بالإسماعيلية</a> — Balou46 — CC BY-SA 4.0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Flamboyants_-_A15906.jpg" target="_blank" rel="noopener">أشجار البونسيانة قديمًا</a> — Paul Castelnau — CC0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Ismail_Pasha.png" target="_blank" rel="noopener">بورتريه الخديوي إسماعيل</a> — مؤلف مجهول — ملكية عامة</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Llegada_del_Aguila_a_Ismailia.jpg" target="_blank" rel="noopener">وصول موكب الافتتاح 1869</a> — La Ilustración española y americana — ملكية عامة</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Ismailia,_La_Gare.jpg" target="_blank" rel="noopener">محطة الإسماعيلية قديمًا</a> — مصور مجهول — ملكية عامة</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:ISMAILIA_-_Office_of_the_Suez_Canal_Co.png" target="_blank" rel="noopener">مكتب شركة القناة قديمًا</a> — The Cairo Postcard Trust — ملكية عامة</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:%D9%85%D8%A8%D9%86%D9%89_%D8%A7%D8%B1%D8%B4%D8%A7%D8%AF_%D9%87%D9%8A%D8%A6%D8%A9_%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3_%D9%8A%D8%B7%D9%84_%D8%B9%D9%84%D9%89_%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3.jpg" target="_blank" rel="noopener">مبنى الإرشاد</a> — Alaaeldeeb — CC BY-SA 4.0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Gezicht_op_een_loopgraaf_in_Tall_al_Kabir_In_the_trenches_at_Tel-El-Kebir_(titel_op_object),_RP-F-2001-7-963-29.jpg" target="_blank" rel="noopener">خنادق التل الكبير</a> — Rijksmuseum — CC0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Fayed_War_Cemetery.JPG" target="_blank" rel="noopener">مقبرة فايد الحربية</a> — Nicola — CC BY-SA 3.0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Destroyed_Israeli_armor_near_Ismailia.jpg" target="_blank" rel="noopener">معركة أبو عطوة 1973</a> — مؤلف مجهول — ملكية عامة</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Ismaily_1969.jpg" target="_blank" rel="noopener">فريق الإسماعيلي 1969</a> — ZeyadISC — CC BY-SA 4.0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Richard_Caton_Woodville_(1856-1927)_-_The_Guards_at_Tel-el-Kebir,_13_September_1882_-_RCIN_407434_-_Royal_Collection.jpg" target="_blank" rel="noopener">لوحة معركة التل الكبير</a> — Richard Caton Woodville / Royal Collection — ملكية عامة</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Gezicht_op_redoutes_in_Tall_al_Kabir_aan_het_water_Tel-El-Kebir,_the_redoubts_on_the_canal_bank_(titel_op_object),_RP-F-2001-7-963-30.jpg" target="_blank" rel="noopener">تحصينات التل الكبير 1882</a> — Rijksmuseum — CC0</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:In_the_graveyard_at_Tel-el-Kebir_(14646749518).jpg" target="_blank" rel="noopener">مقبرة التل الكبير</a> — Tasmanian Archives — no known copyright restrictions</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Memorial_-_Queen%27s_Own_Cameron_Highlanders_-_Battle_of_Tel_El_Kabir,_1882_(14645801569).jpg" target="_blank" rel="noopener">نصب التل الكبير التذكاري</a> — Tasmanian Archives — no known copyright restrictions</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:18th_Lancers_Indian_Army_at_Tel_el_Kebir_1918_IWM_Q12938.jpg" target="_blank" rel="noopener">الفرقة 18 لانسرز 1918</a> — Imperial War Museums — ملكية عامة</li>
+  </ul>
+  <p class="credits-note">شعار النادي الإسماعيلي المستخدم في شريط التنقل والهيدر والفوتر مقدَّم من صاحب الموقع بإذنه.</p>
+</template>
+
+<div class="modal-backdrop" id="modal-backdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="modal-close" id="modal-close" aria-label="اقفل">✕</button>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
